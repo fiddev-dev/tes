@@ -1,0 +1,36 @@
+body{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.center{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.wrapper{
+    border: 2px black solid;
+    padding: 30px;
+    background-color: indigo;
+    color: #fff;
+}
+.input{
+    display: grid;
+    color: #fff;
+    gap: 7px;
+}
+form input[type=text],
+form input[type=number]{
+        padding: 7px;
+        border: 1px solid #ddd;
+        border-radius: 8px;
+        background-color: #fdfdfd;
+}
+form input[type=text],:focus
+form input[type=number]:focus {
+    border-color: #3498db;
+        box-shadow: 0 0 10px rgba(52, 152, 219, 0.2);
+        outline: none;
+}
+button{
+    width: 60px;
+}

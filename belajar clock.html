@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      body {
+      }
+      .center {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+      }
+
+      .clock {
+        position: relative;
+        border: 10px black solid;
+        width: 150px;
+        height: 150px;
+        border-radius: 50%;
+      }
+      .center-dot {
+        position: absolute;
+        background-color: rgb(16, 56, 56);
+        width: 10px;
+        height: 10px;
+        border-radius: 50%;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        z-index: 10;
+      }
+      .hour-hand,
+      .minute-hand,
+      .second-hand {
+        position: absolute;
+        width: 48%;
+        height: 6px;
+        background-color: #333;
+        top: 50%;
+        transform-origin: 100%;
+        transform: rotate(90deg);
+        transition: transform 0.5s ease-in-out;
+      }
+      .minute-hand {
+        height: 4px;
+        background-color: blue;
+      }
+      .second-hand {
+        height: 3px;
+        background-color: red;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="center">
+      <div class="clock">
+        <div class="hour-hand" id="hour"></div>
+        <div class="minute-hand" id="minute"></div>
+        <div class="second-hand" id="second"></div>
+        <div class="center-dot"></div>
+      </div>
+    </div>
+  </body>
+</html>

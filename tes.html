@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <label for="no1">number</label>
+    <input type="number" id="number1" />
+    <label for="+">+</label>
+    <label for="no2">number 2</label>
+    <input type="number" id="number2" />
+    <button onclick="tambah()">jumlahkan</button>
+    <br />
+    <h3>hasil: <span id="hasil">0</span></h3>
+    <script>
+      function tambah() {
+        const num1 = parseFloat(document.getElementById("number1").value);
+        const num2 = parseFloat(document.getElementById("number2").value);
+        const hasil = document.getElementById("hasil");
+
+        const jumlah = num1 + num2;
+
+        hasil.textContent = jumlah;
+      }
+    </script>
+  </body>
+</html>

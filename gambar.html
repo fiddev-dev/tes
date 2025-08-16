@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      .center {
+        margin: 200px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+      }
+      .behind {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+
+      .container {
+        opacity: 0;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        position: absolute;
+        transition: 0.5s;
+      }
+      .container:hover {
+        transform: translateY(-70px);
+        opacity: 1;
+      }
+
+      .color {
+        background-color: rgb(255, 0, 0);
+        border-radius: 300px;
+        color: blue;
+        width: 100px;
+        height: 100px;
+      }
+      .color2 {
+        background-color: blue;
+        border-radius: 300px;
+        color: blue;
+        width: 100px;
+        height: 100px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="center">
+      <div class="container">
+        <div class="color">1</div>
+      </div>
+      <div class="behind">
+        <div class="color2">1</div>
+      </div>
+    </div>
+  </body>
+</html>

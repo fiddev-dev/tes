@@ -1,0 +1,27 @@
+body {
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+}
+.center {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  transform: translateY(50px);
+}
+.card {
+  border-radius: 10px;
+  border: 2px black solid;
+  width: 500px;
+  height: 300px;
+  padding: 30px;
+  background-image: url(background.jpeg);
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+.card img {
+  width: 130px;
+  height: 130px;
+}
+.teks {
+  font-size: 20px;
+}

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      .container {
+      }
+      .color {
+        background-color: blue;
+        border-radius: 300px;
+        color: blue;
+        width: 100px;
+        height: 100px;
+        transition: 1s;
+        transform-style: preserve-3d;
+      }
+      .color:hover {
+        transform: rotatey(70deg);
+        transform: rotateX(90deg);
+        background-color: rgb(84, 50, 196);
+      }
+      .isi {
+        background-color: rgb(255, 0, 217);
+        border-radius: 300px;
+        width: 100px;
+        height: 100px;
+        animation: putar 20s infinite ease;
+      }
+      @keyframes putar {
+        0% {
+          transform: translateX(1200px);
+        }
+        100% {
+          transform: translateX(-150px);
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="color">1</div>
+      <div class="color">1</div>
+    </div>
+    <div class="animasi">
+      <div class="isi">1</div>
+    </div>
+  </body>
+</html>
